@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "How to play Tic-tac-toe"
+thumbnail: /images/tic-tac-toe.png
 ---
 I created this graphic with a free template from <a href="https://www.canva.com/">Canva</a>, a graphic-design tool website.
 

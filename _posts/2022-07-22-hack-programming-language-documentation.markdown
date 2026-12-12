@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Hack programming language documentation"
+thumbnail: /images/facebook-open-source.png
 ---
 At Facebook / Meta, I worked as the main documentation writer for the Hack programming language. It's disingenuous to imply I was the only one publishing updates, because there are many internal and external contributors; however, for two years, I was the main writer associated with improving the experience and content of the documentation.
 

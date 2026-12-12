@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Example API reference documentation"
+thumbnail: /images/api-endpoints.png
 ---
 This document demonstrates how a developer would work with an example API that transmits data between a mail-sorting machine and a company’s server. 
 

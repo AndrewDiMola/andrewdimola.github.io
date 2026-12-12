@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Webflow developer documentation"
+thumbnail: /images/webflow-data-api.png
 ---
 I worked with the Webflow team to restructure their developer documentation.
 

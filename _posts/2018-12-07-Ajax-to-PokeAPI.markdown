@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Creating AJAX requests with the PokéAPI"
+thumbnail: /images/pokéapi.png
 ---
 The PokéAPI is a full RESTful API linked to an extensive database detailing everything about the Pokémon main game series.
 

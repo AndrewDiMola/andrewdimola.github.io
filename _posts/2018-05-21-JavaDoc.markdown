@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Example JavaDoc"
+thumbnail: /images/find-needles.png
 ---
 This document demonstrates how a Java programmer would call a Java method named `findNeedles`. 
 I generated it using Java SE 11 with a tool called javadoc. 

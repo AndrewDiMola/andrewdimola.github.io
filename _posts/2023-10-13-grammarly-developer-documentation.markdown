@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Grammarly for Developers developer documentation"
+thumbnail: /images/grammarly-dictionary-feature.png
 ---
 At Grammarly, I maintained the GitHub repository and developer documentation for the Grammarly for Developers product.
 

@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "LÖVE Quickstart"
+thumbnail: /images/love-engine-logo.png
 ---
 Box Runner is a "Hello World!"-style game for learning the basics of [LÖVE](https://love2d.org/) / [Lua](https://www.lua.org/docs.html). It was inspired by the [T-Rex Game](https://trex-runner.com/).
 

@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Choosing between SOAP and REST web services"
+thumbnail: /images/library-case-study.png
 ---
 When designing a web service, spend time considering both the end user and the service itself.
 For example, how many requests do you expect the service to handle on an average day? A
