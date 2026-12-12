@@ -2,8 +2,12 @@
 layout: default
 ---
 <div class="post-list">
+  <h1 class="post-title p-name" itemprop="name headline">About this website</h1>
+  <p>
+    A collection of Andrew DiMola's writing samples. This website is built with Jekyll (Minima) and deployed with GitHub Pages. 
+    To learn more about Andrew, check out their <a href="https://www.drewdimola.com">main website</a>!
+  </p>
   <h1 class="post-title p-name" itemprop="name headline">Writing samples</h1>
-  <p>Here's a list of my writing samples. Let me know if you'd like to see anything else!</p>
   <ul style="list-style: none; padding: 0; margin: 0;">
     {% for post in site.posts %}
       <li style="display: flex; align-items: flex-start; gap: 24px; {% unless forloop.last %}padding-bottom: 28px; margin-bottom: 28px; border-bottom: 1px solid #eaecef;{% endunless %}">
