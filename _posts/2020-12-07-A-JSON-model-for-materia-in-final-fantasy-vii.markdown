@@ -85,7 +85,7 @@ Finally, here's a concrete example using the above model.
   ],
   "equipEffect": {
     "maxHP": {
-      "modifer": 0.98,
+      "modifier": 0.98,
       "operation": "multiply"
     },
     "maxMP": {
